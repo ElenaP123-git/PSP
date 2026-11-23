@@ -7,7 +7,7 @@ public class HiloPadre {
         Hilo hilo1 = new Hilo("hilo 1");
         Hilo hilo2 = new Hilo("hilo 2");
         
-        // Arrancamos los hilos en paralelo con el método start()
+        // Arrancamos (run) los hilos en paralelo con el método start()
         hilo1.start();
         hilo2.start();
         
