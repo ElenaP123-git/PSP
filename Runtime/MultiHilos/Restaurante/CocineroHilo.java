@@ -23,9 +23,9 @@ public class CocineroHilo implements Runnable{
 		
 		for (int i = 0; i < totalPlatos; i++) {
 			try {
-				System.out.println(nombreHilo + " empieza a preparar el plato" + i);
+				System.out.println(nombreHilo + " empieza a preparar el plato " + i);
 				Thread.sleep(5000);
-				System.out.println("Me pongo a cocinar " + this.nombreHilo);
+				System.out.println("Se pone a cocinar " + this.nombreHilo);
 				bandeja.pongoPlato(nombreHilo);
 			} catch (InterruptedException e) {
 				Thread.currentThread().interrupt();

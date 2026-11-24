@@ -9,9 +9,9 @@ public class RestauranteMain {
 		
 		List<Thread> hilos = new ArrayList<>();
 		hilos.add(new Thread(new CocineroHilo(bandeja, "Cocinero")));
-		hilos.add(new Thread(new ComensalHilo(bandeja, "Cocinero 1")));
-		hilos.add(new Thread(new ComensalHilo(bandeja, "Cocinero 2")));
-		hilos.add(new Thread(new ComensalHilo(bandeja, "Cocinero 3")));
+		hilos.add(new Thread(new ComensalHilo(bandeja, "Cliente 1")));
+		hilos.add(new Thread(new ComensalHilo(bandeja, "Cliente 2")));
+		hilos.add(new Thread(new ComensalHilo(bandeja, "Cliente 3")));
 		
 		for (Thread hilo: hilos) {
 			hilo.start();

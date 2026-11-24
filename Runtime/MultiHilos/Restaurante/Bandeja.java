@@ -22,7 +22,7 @@ public class Bandeja {
 			wait();
 		}
 		bandejaPlatos.add(plato);
-		System.out.println(Thread.currentThread().getName() + " deposita " + plato + " (" + bandejaPlatos.size() + "/" + capacidad + ")");
+		System.out.println(Thread.currentThread().getName() + " deposita " + bandejaPlatos.size() + "/" + capacidad + " platos");
 		notifyAll();
 	}
 
@@ -32,7 +32,7 @@ public class Bandeja {
 			wait();
 		}
 		String plato = bandejaPlatos.remove(0);
-		System.out.println(Thread.currentThread().getName() + " retira " + plato + " (" + bandejaPlatos.size() + "/" + capacidad + ")");
+		System.out.println(Thread.currentThread().getName() + " retira " + bandejaPlatos.size() + "/" + capacidad + " plato");
 		notifyAll();
 		return plato;
 	}
